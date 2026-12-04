@@ -32,7 +32,7 @@ export default function Footer() {
       </nav>
 
       <p className="text-xs text-[#4b2e1f]/60">
-        © {new Date().getFullYear()} Café do Mimin
+        © 2026 Café do Mimin
       </p>
     </footer>
   );
